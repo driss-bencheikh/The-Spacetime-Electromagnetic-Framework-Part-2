@@ -2,6 +2,8 @@
 
 **Field Dynamics, Clifford Transport and a One-Family Pati–Salam Construction** — Driss Bencheikh, Independent Researcher.
 
+**Website:** https://sefphysics.org explains the framework by subject, with each result, its conditions and its checks.
+
 **Version 1.0.0 — Preprint** (24 November 2026).
 
 **DOI of version 1.0.0:** [10.5281/zenodo.24517088](https://doi.org/10.5281/zenodo.24517088) (Zenodo record).
